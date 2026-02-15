@@ -6,7 +6,7 @@ import logo from "../assets/logo.png";
 const Footer = () => {
 
   const quickLinksLeft = [
-    { name: "Home", path: "/home" },
+    { name: "Home", path: "/" },
     { name: "The Vision", path: "/the-vision" },
     { name: "Products", path: "/products" },
     { name: "Solutions", path: "/solutions" },

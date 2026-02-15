@@ -2,7 +2,7 @@ import React from 'react'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import AppLayout from './Layout/AppLayout'
 import ErrorPage from './Components/ErrorPage'
-import Home from './Pages/Home'
+
 import VisionAndAbout from './Pages/VisionAndAbout'
 import Products from './Pages/Products'
 import Solutions from './Pages/Solutions'
@@ -15,6 +15,7 @@ import Insights from './Pages/Insights'
 import PrivacyPolicy from './Pages/PrivacyPolicy'
 import TermsAndConditions from './Pages/TermsAndConditions'
 import Contact from './Pages/Contact'
+import Home from './Pages/Home'
 
 
 const App = () => {
@@ -25,7 +26,7 @@ const App = () => {
     errorElement: <ErrorPage/>,
     children:[
       {
-        path:'/home',
+        path:'/',
         element: <Home/>
       },
       {
